@@ -1,10 +1,30 @@
 {
   "notified": {
-    "Y|2027-05-24|2027-05-25|Any Available Unit": 1796079361451,
-    "Y|2027-05-25|2027-05-26|Any Available Unit": 1796079361451,
+    "Y|2027-05-24|2027-05-25|Any Available Unit": 1796663931773,
+    "Y|2027-05-25|2027-05-26|Any Available Unit": 1796663931773,
     "Y|2027-05-26|2027-05-27|Any Available Unit": 1796124396420
   },
   "hits": [
+    {
+      "prop": "Y",
+      "checkIn": "2027-05-24",
+      "checkOut": "2027-05-25",
+      "nights": 1,
+      "guest": "RAMOS / PAUL | Selvidge / Gloria",
+      "roomType": "Any Available Unit",
+      "price": "",
+      "remaining": 1
+    },
+    {
+      "prop": "Y",
+      "checkIn": "2027-05-25",
+      "checkOut": "2027-05-26",
+      "nights": 1,
+      "guest": "RAMOS / PAUL | Selvidge / Gloria",
+      "roomType": "Any Available Unit",
+      "price": "",
+      "remaining": 1
+    },
     {
       "prop": "Y",
       "checkIn": "2027-05-26",
@@ -156,14 +176,14 @@
       "remaining": 1
     }
   ],
-  "runs": 733,
+  "runs": 734,
   "fx": 6.674023,
-  "lastRun": 1796662758001,
+  "lastRun": 1796663933412,
   "lastResult": {
     "ok": 3,
     "fail": 0,
-    "hits": 0,
-    "sent": 0,
-    "ms": 8993
+    "hits": 2,
+    "sent": 2,
+    "ms": 40474
   }
 }
