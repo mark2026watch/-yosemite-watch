@@ -1,8 +1,7 @@
 {
   "notified": {
     "Y|2027-05-24|2027-05-25|Any Available Unit": 1796663931773,
-    "Y|2027-05-25|2027-05-26|Any Available Unit": 1796663931773,
-    "Y|2027-05-26|2027-05-27|Any Available Unit": 1796124396420
+    "Y|2027-05-25|2027-05-26|Any Available Unit": 1796663931773
   },
   "hits": [
     {
@@ -176,14 +175,14 @@
       "remaining": 1
     }
   ],
-  "runs": 781,
+  "runs": 782,
   "fx": 6.679703,
-  "lastRun": 1796728077454,
+  "lastRun": 1796731280413,
   "lastResult": {
     "ok": 0,
     "fail": 3,
     "hits": 0,
     "sent": 0,
-    "ms": 35406
+    "ms": 32345
   }
 }
