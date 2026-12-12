@@ -175,14 +175,14 @@
       "remaining": 1
     }
   ],
-  "runs": 1073,
+  "runs": 1074,
   "fx": 6.692041,
-  "lastRun": 1797099160765,
+  "lastRun": 1797099842242,
   "lastResult": {
-    "ok": 0,
-    "fail": 3,
-    "hits": 0,
+    "ok": 3,
+    "fail": 0,
+    "hits": 1,
     "sent": 0,
-    "ms": 55240
+    "ms": 30296
   }
 }
